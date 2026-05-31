@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>home</title>
+</head>
+<body>
+
+   
+
+  <div class="minhas_reservas">
+      <h2>reservas</h2>
+   {{#each reservas}}
+      <ul>
+        <li><span>reserva:</span><span class="name"> {{this.nome}}</span> <span class="data-hora"></span>data e hora: <span class="date"> {{this.date}}</span>
+          <div class="botoes-container">
+             <div class="deleteReserva">
+            <form action="/deletarReserva/{{this._id}}" method="post">
+               <button>X</button>
+           </form>
+           </div>
+            <div class="update">
+                <a href="/editarReserva/{{this._id}}">editar</a>
+            </div>
+          </div>
+        </li>
+    </ul>
+   {{/each}}
+  </div>
+</body>
+</html>

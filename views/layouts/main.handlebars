@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>main</title>
+    <link rel="stylesheet"
+         href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="main">
+
+
+<div class="logo">
+    <div class="logo-icon">✂️ 💈 🪒</div>
+    <h1>Barber System</h1>
+    <p>Sistema de Agendamentos</p>
+</div>
+
+<div class="topbar">
+
+ <div class="top-user">
+
+{{#if user}}
+
+
+<div class="user-card">
+
+    <div class="avatar">
+        <i class="fa-solid fa-user"></i>
+    </div>
+
+    <div class="user-data">
+        <span>{{user.nome}}</span>
+
+        {{#if user.isAdmin}}
+            <small>🛡️ Administrador</small>
+        {{else}}
+            <small>💈 Cliente</small>
+        {{/if}}
+    </div>
+
+    <div class="user-actions">
+        <a href="/logout" class="logout-btn">
+            <i class="fa-solid fa-right-from-bracket"></i>
+            Sair
+        </a>
+    </div>
+
+</div>
+
+
+{{else}}
+
+
+<div class="guest-card">
+
+    <i class="fa-solid fa-user"></i>
+
+    <span>Você não está logado</span>
+
+    <a href="/" class="login-btn">
+        Fazer Login
+    </a>
+
+</div>
+
+
+{{/if}}
+
+</div>
+
+</div>
+
+</div>
+
+<div class="rotas">
+    <a href="/home">🏠 Início</a>
+    <a href="/criarReserva">📅 Nova Reserva</a>
+    <a href="/home">📋 Reservas</a>
+</div>
+
+
+
+
+
+     
+       
+   
+    {{{body}}}
+</body>
+</html>

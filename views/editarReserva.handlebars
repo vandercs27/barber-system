@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>editar reserva</title>
+</head>
+<body>
+       <h2>editar reserva</h2>
+           <form action="/editarReserva/{{reserva._id}}" method="post">
+                <input type="text" name="nome" id="nome" value="{{reserva.nome}}" placeholder="digite o nome a ser editado">
+                <input type="datetime-local" name="date" id="date" value="{{reserva.date}}">
+                <button type="submit">editar</button>
+           </form>
+</body>
+</html>

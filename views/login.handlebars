@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login</title>
+</head>
+<body>
+    <div class="login">
+        <h2>faça seu login</h2>
+        <form action="/login" method="post">
+            <input type="text" name="nome" id="nome" placeholder="digite o seu nome" required>
+            <input type="email" name="email" id="email" placeholder="digite o seu email" required>
+             <input type="password" name="password" id="password" placeholder="digite sua senha" required>
+             <button type="submit">entrar</button>
+             <div class="link">
+                <p>NÃO TEM REGISTRO? <a href="/register">REGISTRE-SE</a></p>
+             </div>
+        </form>
+    </div>
+</body>
+</html>
